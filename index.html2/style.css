@@ -1,0 +1,36 @@
+.video {
+    color: red;
+    background-color: rgb(223, 112, 8);
+}
+#maps {
+    color: red;
+    background-color: rgb(238, 132, 12);
+}
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 900;
+    font-style: oblique;
+    line-height: normal;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1.5px
+}
+*{
+    background-image: url('./batman\ flying.jpg');
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+.list{
+    text-align:left;
+    font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: medium;
+    background-color: black;
+}
+ul > li{
+    color: brown;
+}
