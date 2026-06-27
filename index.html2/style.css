@@ -12,12 +12,12 @@ body {
     font-weight: 900;
     font-style: oblique;
     line-height: normal;
-    text-align: center;
+    text-align: left;
     text-transform: uppercase;
     letter-spacing: 1.5px
 }
 *{
-    background-image: url('./batman\ flying.jpg');
+    /* background-image: url('./batman\ flying.jpg'); */
     background-size:cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -29,8 +29,45 @@ body {
     font-style: italic;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-size: medium;
-    background-color: black;
+    background-color: white;
 }
 ul > li{
     color: brown;
 }
+
+.text{
+    font-size: 300px;
+}
+@media(max-width: 250px) {
+    .phone{
+        font-size: 90px;
+    }
+    }
+
+
+@media(max-width: 7200px) {
+    .phone{
+        font-size: 60px;
+    }
+}
+    @media(max-width: 840px) {
+    .phone{
+        font-size: 50px;
+    }
+    }            
+    @media(max-width: 1050px) {
+    .phone{
+        font-size: 30px;
+    }
+    }
+
+    @media(max-width: 1200px) {
+    .phone{
+        font-size: 20px;
+    }
+} 
+    @media(max-width: 1440px ){
+    .phone{
+        font-size: 15px;
+    }
+} 
