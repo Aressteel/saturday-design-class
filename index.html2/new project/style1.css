@@ -1,0 +1,116 @@
+ * { margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+ }
+
+
+body {
+     background-image: url("wallpaper (6).jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-size: medium;
+    background-color: white;
+}
+.services {
+    background-color: white;
+    padding: 80px 20px;
+}
+.services-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+    max-width: 1200px;
+}
+.service-box {
+    flex: 1;
+    text-align: center;
+}
+.icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+.nav-section-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+.image img {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    height: 100%;
+    background-color: white;
+    font-weight: lighter;
+    width: 100%;
+    box-sizing: border-box;
+}
+.advice{
+    text-align: center;
+    background-color: white;
+}
+.advice-container {
+    background-color: white;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-self: center;
+    gap: 30px;
+    margin: 0;
+    max-width: 1200px;
+}
+
+.advice img{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+
+}
+.advice1 {
+    font-size: 30px;
+}
+
+.last {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-size: 20px;
+    color: white;
+}
+.end{background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.footer-links{
+    align-items:left;
+    display: flex;
+    gap: 20px;
+}
+.copyright{
+    text-align: left;
+    font-size: 20px;
+    color: #888;
+}
+.footer-icons{
+    display: flex;
+    gap: 10px;
+}

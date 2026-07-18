@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <script>
+        // step 1: convert a score into a grade point
+        function getgradepoint(score) { 
+            if (score >= 70) {
+                return 5;
+            } else if (score >= 60) {
+                return 4;
+            } else if (score >= 50) {
+                return 3;
+            } else if (score >= 45) {
+                return 3;
+            } else if (score >= 40) {
+                return 2;
+            } else {
+                return 0;
+            }
+        }
+// step 2: number of courses the student took and rumming total
+        let numberofcourses = prompt("number of courses");
+        let totalunits = 0;
+        let totalgradepoint = 0;
+
+        for (let i = 1; i <= numberofcourses; i++) {
+            let unit = parseInt(prompt("Course" + i + ": enter the course unit(e.g 2, 3)"));
+            let score = parseInt(prompt("Course"+ i + ": enter the score (0-100)"));
+
+            let gradepoint = getgradepoint(score);
+            let coursegradepoint = gradepoint * unit;
+            
+            totalunits = totalunits + unit;
+            totalgradepoint = totalgradepoint + coursegradepoint;
+            
+            console.log("course" + i + " -> Unit:" + unit + ", Score: " + score + ", Gradepoint:" + gradepoint)
+        }
+         let cgpa = totalgradepoint / totalunits;
+             console.log("Total units:" + totalunits)
+             console.log("Total Grade Points:" + totalgradepoint)
+             console.log("Your CGPA is:" + cgpa.toFixed(2));
+
+             alert("Your CGPA is" + cgpa.toFixed(2))
+             
+
+             Array
+             let shoppingitems = ["gala","mango","pawpaw"]
+             for (const market of shoppingitems) {
+                console.log(market)
+                
+             }
+
+
+
+        // alert ("ares")
+        // console.log("konichiwa")
+        // prompt("what is your name")
+        // let name="Ares"
+        // const name="lol"
+
+        // let my_name=prompt("what is my name")
+        // let my_surname=prompt("what is my surname")
+        // let my_age=prompt("what is my age")
+        // alert("HELLO"+my_name + my_surname +my_age);
+        
+// let x=10;
+// let y=20;
+// let z=x+y;
+// alert(z)
+
+// let a= Number("10")
+// let b= String(20)
+// alert(a+b)
+// function checkDay() {
+//     let day= prompt("what day is today");
+//     day = day.toLowerCase();
+// let message ="";
+// if (day === "monday") {
+//     message = "today is monday";
+// } else if (day ==="tuesday"){
+//     message = "today is tuesday"
+// } else if (day === "Wednesday"){
+//     message = "sports day"
+// } else if (day ==="thursday"){
+//     message = "prayers"
+// } else if ( day ==="friday") {
+//     message = "jumuah prayer"
+// } else if (day ==="saturday"){
+//     message = "Norway match"
+// } else if (day === "sunday"){
+//     message = "church service"
+// } else {
+//     message = "Oops!! This is not a day of the week"
+// }
+
+//     document.querySelector(".result").innerText = message;
+
+// }
+
+
+    // function greet(name, surname) {
+    //     alert(name+surname)
+    // }
+
+    // greet("Ares","steel");
+
+    // document.getElementById("day").innerText = "ohaiyo sekai"
+    // document.querySelector(".week").innerText = "week 9"
+    // document.querySelector(".WEEKEND").innerHTML =" <b> I'ts the weekend! let's vibe <b>"
+
+
+        // for( let i = 10; i < 10; i++){
+        //     cconsole.log(i)
+        
+    </script>
+    
+</Body>
+</html>
